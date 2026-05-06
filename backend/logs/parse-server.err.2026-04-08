@@ -1,0 +1,16 @@
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: mongoURI","timestamp":"2026-04-08T12:05:46.660Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: mongodbURI","timestamp":"2026-04-08T15:04:41.106Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: mongodbURI","timestamp":"2026-04-08T15:36:28.686Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:05:19.413Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:28:46.520Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:30:00.121Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:32:00.368Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:32:13.617Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:32:20.882Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:32:43.448Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:32:51.305Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:33:56.771Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:34:04.630Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:34:31.069Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:40:58.258Z"}
+{"level":"error","message":"Invalid key(s) found in Parse Server configuration: defaultACL","timestamp":"2026-04-08T17:42:00.236Z"}
